@@ -68,4 +68,8 @@ dependencies {
     // Room
     implementation(libs.room.runtime)
     ksp(libs.room.compiler)
+
+    // Test
+    testImplementation(libs.kotlinx.coroutines.test)
+
 }

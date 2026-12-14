@@ -14,6 +14,8 @@ navigationCompose = "2.10.2"
 retrofit = "3.0.0"
 ksp = "2.3.12"
 room = "3.0.3"
+kotlinxCoroutinesTest = "1.11.0"
+
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -41,6 +43,8 @@ converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref
 
 room-runtime = { module = "androidx.room3:room3-runtime", version.ref = "room" }
 room-compiler = { module = "androidx.room3:room3-compiler", version.ref = "room" }
+
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutinesTest" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
